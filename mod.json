@@ -9,7 +9,6 @@
 	"early-load": true,
 	"version": "v1.0.0",
 	"developer": "RayDeeUx",
-	"id": "raydeeux.steamachievementsonmobile",
 	"repository": "https://codeberg.org/RayDeeUx/SteamAchievementsOnMobile",
 	"description": "Brings the Steam-exclusive achiements to mobile.",
 	"links": {
