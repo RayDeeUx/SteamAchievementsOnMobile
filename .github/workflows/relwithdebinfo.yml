@@ -36,8 +36,8 @@ jobs:
           build-config: RelWithDebInfo
           export-symbols: true
           export-pdb: true
-          # bindings: RayDeeUx/bindings
-          # bindings-ref: "GJPathRewardPopup"
+          bindings: RayDeeUx/bindings
+          bindings-ref: "these-two-goddamn-button-callbacks"
           combine: true
           target: ${{ matrix.config.target }}
 
